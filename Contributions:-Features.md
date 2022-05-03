@@ -42,3 +42,18 @@ BLOCKS (0) (100000) {
     }
 }
 ```
+
+## Public Member Query: blockOffset
+Extension of the syntax for smart contract filters. Let the current block number be ```n```. Allows the specification of a blockOffset ```in {-1, 0}``` to execute public member queries on the world state at block number ```n - 1```. I.e., capturing state variables before the currently examined transactions were executed.
+
+### Limitation
+This is not useful if multiple transactions inside the same blocks change the queried state variable.
+
+### Syntax
+
+```
+BLOCKS (0) (100000) {
+    SMART CONTRACT (-1) (0x06012c8cf97BEaD5deAe237070F9587f8E7A266d) (uint256 id = totalSupply()) {
+        ...
+    }
+}
