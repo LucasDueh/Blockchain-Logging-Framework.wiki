@@ -1,7 +1,9 @@
-### Transaction Input Filter
+## Transaction Input Filter
 
 Checks whether the transaction input field of a transaction (with specified recipient address) matches the specified function signature.
 If so, the input arguments can be accessed in the following block scope.
+
+### Syntax
 
 ```
 BLOCKS (0) (100000) {
@@ -13,10 +15,11 @@ BLOCKS (0) (100000) {
 }
 ```
 
-### Transaction Replay
+## Transaction Replay
 
-A transaction replay is nested inside a transaction input filter. It invokes the re-execution of the related transaction and allows access to the specified output of the underlying function call.
+A transaction replay is nested inside a transaction input filter. It invokes the re-execution of the related transaction and allows access to the specified output of the underlying function call. Let the examined transaction be ```n```. This requires the re-execution of all transactions ```m <= n-1```. Thus, a transaction replay takes a relatively long time to process.
 
+### Syntax
 Let us look at an example. Here, we have an external function of a smart contract written in Solidity. The output of the function is a uint256.
 
 ```
@@ -26,7 +29,7 @@ function giveBirth(uint256 _matronId)
 { ... }
 ```
 
-The following code block enables capturing the input as well as the output of the function.
+The following code block enables capturing the input as well as the output of the function. The output variable is accessible in the following block scope.
 
 ```
 BLOCKS (0) (100000) {
