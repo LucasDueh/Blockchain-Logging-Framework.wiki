@@ -8,8 +8,10 @@
 
 4. To build the project, run
 
-```cd Blockchain-Logging-Framework
-mvn verify```
+```
+cd Blockchain-Logging-Framework
+mvn verify
+```
 
 ### Validate and Extract
 
