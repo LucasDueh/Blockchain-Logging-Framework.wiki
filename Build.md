@@ -26,13 +26,7 @@ The output folder specified in the manifest, needs to be created manually. For i
 
 ```SET OUTPUT FOLDER "./output";```
 
-requires the existence of the associated folder:
-
-```
-cd Blockchain-Logging-Framework/target
-mkdir output
-```
-
+requires the existence of the associated folder.
 Then, run
 
 ```
