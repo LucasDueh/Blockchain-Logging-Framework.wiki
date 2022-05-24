@@ -15,12 +15,16 @@ mvn verify
 
 ### Validate and Extract
 
-1. Validate
+1. Validate:
 
-```cd Blockchain-Logging-Framework/target
-java -jar bld-cmd.jar validate path/to/manifest/file```
+```
+cd Blockchain-Logging-Framework/target
+java -jar bld-cmd.jar validate path/to/manifest/file
+```
 
-2. Extract
+2. Extract:
 
-```cd Blockchain-Logging-Framework/target
-java -jar bld-cmd.jar extract path/to/manifest/file```
+```
+cd Blockchain-Logging-Framework/target
+java -jar bld-cmd.jar extract path/to/manifest/file
+```
