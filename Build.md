@@ -17,7 +17,7 @@ mvn verify
 
 ```
 cd Blockchain-Logging-Framework/target
-java -jar bld-cmd.jar validate path/to/manifest/file
+java -jar blf-cmd.jar validate path/to/manifest/file
 ```
 
 ### Extract
@@ -31,5 +31,5 @@ Then, run
 
 ```
 cd Blockchain-Logging-Framework/target
-java -jar bld-cmd.jar extract path/to/manifest/file
+java -jar blf-cmd.jar extract path/to/manifest/file
 ```
