@@ -13,16 +13,27 @@ cd Blockchain-Logging-Framework
 mvn verify
 ```
 
-### Validate and Extract
-
-1. Validate:
+### Validate
 
 ```
 cd Blockchain-Logging-Framework/target
 java -jar bld-cmd.jar validate path/to/manifest/file
 ```
 
-2. Extract:
+### Extract
+
+The output folder specified in the manifest, needs to be created manually. For instance,
+
+```SET OUTPUT FOLDER "./output";```
+
+requires 
+
+```
+cd Blockchain-Logging-Framework/target
+mkdir output
+```
+
+Then, run
 
 ```
 cd Blockchain-Logging-Framework/target
