@@ -7,11 +7,12 @@ The following endpoints are instantiated by the cloud-based services [Alchemy](h
 * ```wss://mainnet.infura.io/ws/v3/ecc103e7c4f4426ab15fb39e38176d67```
 
 ## Determining a Suitable Block Range
-In order to extract meaningful data, it is necessary to find out a block range that holds lots of transactions related to the DApp under scrutiny. A suitable time frame can be inferred by inspecting the DApp-related etherscan page and then navigating to `Analytics > Transactions`. To get the block by date, a suitable npm package is [ethereum-block-by-date](https://www.npmjs.com/package/ethereum-block-by-date).
+In order to extract meaningful data, it is necessary to find out a block range that holds lots of transactions related to the DApp under scrutiny. A suitable time frame can be inferred by visiting the DApp-related etherscan page and then navigating to the time series graph under `Analytics > Transactions`. To get the block by date, a suitable npm package is [ethereum-block-by-date](https://www.npmjs.com/package/ethereum-block-by-date).
 
 # DApps
 
 ## SportCrypt
+* Contracts: [SportCrypt(0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)SportCrypt
 * Path: ```src/main/resources/thesis/alchemix/sportcrypt.bcql```
 * GitHub: ```https://github.com/sportcrypt/sportcrypt-contract```
 
