@@ -21,6 +21,34 @@ The ABI of a contract can be copied from the respective Etherscan page by naviga
 ### Determining a Suitable Block Range
 In order to extract meaningful data, it is necessary to find out a block range that holds lots of transactions related to the DApp under scrutiny. A suitable time frame can be inferred by visiting the DApp-related Etherscan page and then navigating to the time series graph under `Analytics > Transactions`. To get the block by date, a suitable npm package is [ethereum-block-by-date](https://www.npmjs.com/package/ethereum-block-by-date).
 
+Example Script (written in JavaScript):
+
+```
+const EthDater = require('ethereum-block-by-date');
+const provider = new ethers.providers.CloudflareProvider();
+
+const dater = new EthDater(
+  provider // Ethers provider, required.
+);
+
+const getBlockNumbers = async () => {
+  let startBlock = await dater.getDate(
+    '2019-03-14T00:00:00Z', // Date, required. Any valid moment.js value: string, milliseconds, Date() object, moment() object.
+    true, // Block after, optional. Search for the nearest block before or after the given date. By default true.
+    false // Refresh boundaries, optional. Recheck the latest block before request. By default false.
+  );
+
+  let endBlock = await dater.getDate(
+    '2019-03-17T00:00:00Z',
+    true,
+    false
+  );
+
+  console.log(startBlock);
+  console.log(endBlock);
+};
+```
+
 ## DApps
 For each examined DApp, the contract names and addresses, the links to related Etherscan pages, the path to the manifest document and a link to the documentation/whitepaper/Github are supplied.
 
