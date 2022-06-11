@@ -2,7 +2,7 @@
 
 ## Connecting to an Ethereum Node
 A connection to an Ethereum node is required. This can be done by setting up an own node or by making use of cloud-based services.
-The following endpoints are instantiated by the cloud-based services [Alchemy](https://www.alchemy.com) and [Infura](https://infura.io):
+The following endpoints have been instantiated by the cloud-based services [Alchemy](https://www.alchemy.com) and [Infura](https://infura.io):
 * ```wss://eth-mainnet.alchemyapi.io/v2/43UD7sDV0NX1hgJIZZms5btltccfFqqN```
 * ```wss://mainnet.infura.io/ws/v3/ecc103e7c4f4426ab15fb39e38176d67```
 
