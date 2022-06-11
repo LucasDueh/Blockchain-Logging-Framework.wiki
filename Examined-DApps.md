@@ -29,18 +29,23 @@ For each examined DApp, the contract names and addresses, the links to related E
 * Contract(s): [SportCrypt (0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)
 * Process Activities (solely based on Solidity events):
   * _Match Created_
-  * _Positions Set_ (`LogTrade(address indexed takerAccount,address indexed makerAccount,uint256 indexed matchId,uint256 orderHash,uint8 orderDirection,uint8 price,uint256 longAmount,int256 newLongPosition,uint256 shortAmount,int256 newShortPosition)`)
-  * _Positions Set Error_ (`LogTradeError(address indexed takerAccount,address indexed makerAccount,uint256 indexed matchId,uint256 orderHash,uint16 status)`)
-  * _Position Cancelled_ (`LogOrderCancel(address indexed account,uint256 indexed matchId,uint256 orderHash)`)
-  * _Reward Claimed_ (`LogClaim(address indexed account,uint256 indexed matchId,uint256 amount)`)
-  * _Match Finalized_ (`LogFinalizeMatch(uint256 indexed matchId,uint8 finalPrice)`)
+  * _Positions Set_ 
+    * Solidity Event: `LogTrade(address indexed takerAccount,address indexed makerAccount,uint256 indexed matchId,uint256 orderHash,uint8 orderDirection,uint8 price,uint256 longAmount,int256 newLongPosition,uint256 shortAmount,int256 newShortPosition)`
+  * _Positions Set Error_
+    * Solidity Event: `LogTradeError(address indexed takerAccount,address indexed makerAccount,uint256 indexed matchId,uint256 orderHash,uint16 status)`
+  * _Position Cancelled_
+    * Solidity Event: `LogOrderCancel(address indexed account,uint256 indexed matchId,uint256 orderHash)`
+  * _Reward Claimed_
+    * Solidity Event: `LogClaim(address indexed account,uint256 indexed matchId,uint256 amount)`
+  * _Match Finalized_
+    * Solidity Event: `LogFinalizeMatch(uint256 indexed matchId,uint8 finalPrice)`
 * Path to Manifest: ```src/main/resources/thesis/alchemix/sportcrypt.bcql```
 * GitHub: [https://github.com/sportcrypt/sportcrypt-contract](https://github.com/sportcrypt/sportcrypt-contract)
 
 ### Alchemix
 * Contract(s): [Alchemist (0x5C6374a2ac4EBC38DeA0Fc1F8716e5Ea1AdD94dd)](https://etherscan.io/address/0x5C6374a2ac4EBC38DeA0Fc1F8716e5Ea1AdD94dd)
 * Process Activities:
-  * correspond to public/external functions
+  * Correspond to public/external functions
 * Path to Manifest: ```src/main/resources/thesis/alchemix/alchemix.bcql```
 * Documentation: [https://alchemix-finance.gitbook.io/user-docs/](https://alchemix-finance.gitbook.io/user-docs/)
 
@@ -62,12 +67,18 @@ For each examined DApp, the contract names and addresses, the links to related E
     * [UniswapV2Pair: USDT (0x0d4a11d5EEaaC28EC3F61d100daF4d40471f1852)](https://etherscan.io/address/0x0d4a11d5EEaaC28EC3F61d100daF4d40471f1852#code)
     * [UniswapV2Pair: WBTC (0xBb2b8038a1640196FbE3e38816F3e67Cba72D940)](https://etherscan.io/address/0xBb2b8038a1640196FbE3e38816F3e67Cba72D940)
 * Process Activities (based on Solidity events and functions):
-  * _Pair Created_ (`PairCreated(address indexed token0,address indexed token1,address pair, uint256 noname)`)
-  * _Tokens Burned_ (`Burn(address indexed sender,uint256 amount0,uint256 amount1,address indexed to)`)
-  * _Tokens Minted_ (`Mint(address indexed sender,uint256 amount0,uint256 amount1)`)
-  * _Tokens Swapped_ (`Swap(address indexed sender,uint256 amount0In,uint256 amount1In,uint256 amount0Out,uint256 amount1Out,address indexed to)`)
-  * _Tokens Synced_ (`Sync(uint112 reserve0,uint112 reserve1)`)
-  * _Tokens Skimmed_ (`skim(address to)`)
+  * _Pair Created_
+    * Solidity Event: `PairCreated(address indexed token0,address indexed token1,address pair, uint256 noname)`
+  * _Tokens Burned_
+    * Solidity Event: `Burn(address indexed sender,uint256 amount0,uint256 amount1,address indexed to)`
+  * _Tokens Minted_
+    * Solidity Event: `Mint(address indexed sender,uint256 amount0,uint256 amount1)`
+  * _Tokens Swapped_
+    * Solidity Event: `Swap(address indexed sender,uint256 amount0In,uint256 amount1In,uint256 amount0Out,uint256 amount1Out,address indexed to)`
+  * _Tokens Synced_
+    * Solidity Event: `Sync(uint112 reserve0,uint112 reserve1)`
+  * _Tokens Skimmed_
+    * Solidity Function: `skim(address to)`
   * Furthermore: Activities corresponding to public/external functions of UniswapV2Router
 * Path to manifests (there is one manifest per Pair contract):
   * ```src/main/resources/thesis/alchemix/uniswap_XYZ.bcql```
@@ -76,10 +87,14 @@ For each examined DApp, the contract names and addresses, the links to related E
 ### Axie Infinity
 * Contract(s): [Axie Infinity: AXIE Token (0xF5b0A3eFB8e8E4c201e2A935F110eAaF3FFEcb8d)](https://etherscan.io/address/0xF5b0A3eFB8e8E4c201e2A935F110eAaF3FFEcb8d)
 * Process Activities (based on Solidity events):
-  * _Axie Spawned_ (`AxieSpawned(uint256 indexed _axieId,address indexed _owner,uint256 _genes)`)
-  * _Axie Retired_ (`AxieRetired(uint256 indexed _axieId)`)
-  * _Axie Evolved_ (`AxieEvolved(uint256 indexed _axieId,uint256 _oldGenes,uint256 _newGenes)`)
-  * _Axie Rebirthed_ (`AxieRebirthed(uint256 indexed _axieId,uint256 _genes)`)
+  * _Axie Spawned_
+    * Solidity Event: `AxieSpawned(uint256 indexed _axieId,address indexed _owner,uint256 _genes)`
+  * _Axie Retired_
+    * Solidity Event: `AxieRetired(uint256 indexed _axieId)`
+  * _Axie Evolved_
+    * Solidity Event: `AxieEvolved(uint256 indexed _axieId,uint256 _oldGenes,uint256 _newGenes)`
+  * _Axie Rebirthed_
+    * Solidity Event: `AxieRebirthed(uint256 indexed _axieId,uint256 _genes)`
 * Path to manifest: ```src/main/resources/thesis/alchemix/axie_infinity.bcql```
 * Whitepaper: [https://whitepaper.axieinfinity.com](https://whitepaper.axieinfinity.com)
 
