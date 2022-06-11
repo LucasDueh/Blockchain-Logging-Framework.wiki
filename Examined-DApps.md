@@ -29,18 +29,19 @@ For each examined DApp, the contract names and addresses, the links to related E
 * Contract(s): [SportCrypt (0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)
 * Path: ```src/main/resources/thesis/alchemix/sportcrypt.bcql```
 * Process Activities (solely based on Solidity events):
-  * Match Created
-  * Positions Set
-  * Positions Set Error
-  * Position Cancelled
-  * Reward Claimed
-  * Match Finalized
+  * _Match Created_
+  * _Positions Set_
+  * _Positions Set Error_
+  * _Position Cancelled_
+  * _Reward Claimed_
+  * _Match Finalized_
 * GitHub: [https://github.com/sportcrypt/sportcrypt-contract](https://github.com/sportcrypt/sportcrypt-contract)
 
 ### Alchemix
 * Contract(s): [Alchemist (0x5C6374a2ac4EBC38DeA0Fc1F8716e5Ea1AdD94dd)](https://etherscan.io/address/0x5C6374a2ac4EBC38DeA0Fc1F8716e5Ea1AdD94dd)
 * Path: ```src/main/resources/thesis/alchemix/alchemix.bcql```
-* Process Activities correspond to the public/external functions
+* Process Activities:
+  * correspond to public/external functions
 * Documentation: [https://alchemix-finance.gitbook.io/user-docs/](https://alchemix-finance.gitbook.io/user-docs/)
 
 ### Uniswap V2
@@ -62,11 +63,11 @@ For each examined DApp, the contract names and addresses, the links to related E
 * Path (there is one manifest per Pair contract):
   * ```src/main/resources/thesis/alchemix/uniswap_XYZ.bcql```
 * Process Activities (based on Solidity events and functions):
-  * Pair Created
-  * Tokens Burned
-  * Tokens Minted
-  * Tokens Swapped
-  * Tokens Skimmed
+  * _Pair Created_ (`PairCreated(address indexed token0,address indexed token1,address pair, uint256 noname)`
+  * _Tokens Burned_
+  * _Tokens Minted_
+  * _Tokens Swapped_
+  * _Tokens Skimmed_
   * Furthermore: Activities corresponding to public/external functions of UniswapV2Router
 * Documentation: [https://docs.uniswap.org/protocol/V2/introduction](https://docs.uniswap.org/protocol/V2/introduction)
 
