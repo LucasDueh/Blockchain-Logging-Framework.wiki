@@ -23,22 +23,22 @@ In order to extract meaningful data, it is necessary to find out a block range t
 ### SportCrypt
 * Contract(s): [SportCrypt (0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)
 * Path: ```src/main/resources/thesis/alchemix/sportcrypt.bcql```
-* GitHub: ```https://github.com/sportcrypt/sportcrypt-contract```
+* GitHub: [https://github.com/sportcrypt/sportcrypt-contract](https://github.com/sportcrypt/sportcrypt-contract)
 
 ### Alchemix
 * Contract(s): [Alchemist (0x5C6374a2ac4EBC38DeA0Fc1F8716e5Ea1AdD94dd)](https://etherscan.io/address/0x5C6374a2ac4EBC38DeA0Fc1F8716e5Ea1AdD94dd)
 * Path: ```src/main/resources/thesis/alchemix/alchemix.bcql```
-* Documentation: ```https://alchemix-finance.gitbook.io/user-docs/```
+* Documentation: [https://alchemix-finance.gitbook.io/user-docs/](https://alchemix-finance.gitbook.io/user-docs/)
 
 ### Uniswap V2
 * Contract(s): 
 * Path: ```src/main/resources/thesis/alchemix/uniswap_TOKEN.bcql```
-* Documentation: ```https://docs.uniswap.org/protocol/V2/introduction```
+* Documentation: [https://docs.uniswap.org/protocol/V2/introduction](https://docs.uniswap.org/protocol/V2/introduction)
 
 ### Axie Infinity
 * Path: ```src/main/resources/thesis/alchemix/axie_infinity.bcql```
-* Whitepaper: ```https://whitepaper.axieinfinity.com```
+* Whitepaper: [https://whitepaper.axieinfinity.com](https://whitepaper.axieinfinity.com)
 
 ### Crypto Kitties
 * Path: ```src/main/resources/thesis/alchemix/crypto_kitties.bcql```
-* Whitepaper: ```https://drive.google.com/file/d/1soo-eAaJHzhw_XhFGMJp3VNcQoM43byS/view```
+* Whitepaper: [https://drive.google.com/file/d/1soo-eAaJHzhw_XhFGMJp3VNcQoM43byS/view](https://drive.google.com/file/d/1soo-eAaJHzhw_XhFGMJp3VNcQoM43byS/view)
