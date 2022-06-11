@@ -31,7 +31,8 @@ In order to extract meaningful data, it is necessary to find out a block range t
 * Documentation: [https://alchemix-finance.gitbook.io/user-docs/](https://alchemix-finance.gitbook.io/user-docs/)
 
 ### Uniswap V2
-* Contract(s): 
+* Contract(s):
+* * [UniswapV2Factory (0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f)](https://etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f)
 * Path: ```src/main/resources/thesis/alchemix/uniswap_TOKEN.bcql```
 * Documentation: [https://docs.uniswap.org/protocol/V2/introduction](https://docs.uniswap.org/protocol/V2/introduction)
 
