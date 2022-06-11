@@ -34,7 +34,12 @@ In order to extract meaningful data, it is necessary to find out a block range t
 * Contract(s):
   * [UniswapV2Factory (0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f)](https://etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f)
   * [Router02 (0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D)](https://etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D)
-* Path: ```src/main/resources/thesis/alchemix/uniswap_TOKEN.bcql```
+  * [UniswapV2Pair: AMPL (0xc5be99A02C6857f9Eac67BbCE58DF5572498F40c)](https://etherscan.io/address/0xc5be99a02c6857f9eac67bbce58df5572498f40c#code)
+  * [UniswapV2Pair: CORE](https://etherscan.io/address/0x32ce7e48debdccbfe0cd037cc89526e4382cb81b)
+  * [UniswapV2Pair: DAI](https://etherscan.io/address/0xa478c2975ab1ea89e8196811f51a7b7ade33eb11)
+  * [UniswapV2Pair: FEI-TRIBE](https://etherscan.io/address/0x9928e4046d7c6513326cCeA028cD3e7a91c7590A)
+* Path (there is one manifest per Pair contract):
+  * ```src/main/resources/thesis/alchemix/uniswap_XYZ.bcql```
 * Documentation: [https://docs.uniswap.org/protocol/V2/introduction](https://docs.uniswap.org/protocol/V2/introduction)
 
 ### Axie Infinity
