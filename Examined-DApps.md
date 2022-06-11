@@ -27,6 +27,13 @@ For each examined DApp, the contract names and addresses, the links to related E
 ### SportCrypt
 * Contract(s): [SportCrypt (0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)
 * Path: ```src/main/resources/thesis/alchemix/sportcrypt.bcql```
+* Process Activities:
+  * Match Created
+  * Positions Set
+  * Positions Set Error
+  * Position Cancelled
+  * Reward Claimed
+  * Match Finalized
 * GitHub: [https://github.com/sportcrypt/sportcrypt-contract](https://github.com/sportcrypt/sportcrypt-contract)
 
 ### Alchemix
