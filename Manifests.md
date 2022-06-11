@@ -6,7 +6,7 @@ The following endpoints are instantiated by the cloud-based services [Alchemy](h
 * ```wss://eth-mainnet.alchemyapi.io/v2/43UD7sDV0NX1hgJIZZms5btltccfFqqN```
 * ```wss://mainnet.infura.io/ws/v3/ecc103e7c4f4426ab15fb39e38176d67```
 
-## Standard Settings for each DApp
+## Manifest Standard Settings
 ```
 SET BLOCKCHAIN "Ethereum";
 SET OUTPUT FOLDER "./output";
