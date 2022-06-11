@@ -68,7 +68,7 @@ For each examined DApp, the contract names and addresses, the links to related E
     * [UniswapV2Pair: WBTC (0xBb2b8038a1640196FbE3e38816F3e67Cba72D940)](https://etherscan.io/address/0xBb2b8038a1640196FbE3e38816F3e67Cba72D940)
 * Process Activities (based on Solidity events and functions):
   * _Pair Created_
-    * Solidity Event: `PairCreated(address indexed token0,address indexed token1,address pair, uint256 noname)` of contract [UniswapV2Factory]
+    * Solidity Event: `PairCreated(address indexed token0,address indexed token1,address pair, uint256 noname)` of contract [UniswapV2Factory](https://etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f)
   * _Tokens Burned_
     * Solidity Event: `Burn(address indexed sender,uint256 amount0,uint256 amount1,address indexed to)` of respective Pair contract
   * _Tokens Minted_
