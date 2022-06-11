@@ -22,7 +22,7 @@ The ABI of a contract can be copied from the respective Etherscan page by naviga
 In order to extract meaningful data, it is necessary to find out a block range that holds lots of transactions related to the DApp under scrutiny. A suitable time frame can be inferred by visiting the DApp-related Etherscan page and then navigating to the time series graph under `Analytics > Transactions`. To get the block by date, a suitable npm package is [ethereum-block-by-date](https://www.npmjs.com/package/ethereum-block-by-date).
 
 ## DApps
-For each examined DApp, the name and address, the link to the related Etherscan page, the path to the manifest document and a link to the documentation/whitepaper/Github is supplied.
+For each examined DApp, the contract names and addresses, the links to related Etherscan pages, the path to the manifest document and a link to the documentation/whitepaper/Github are supplied.
 
 ### SportCrypt
 * Contract(s): [SportCrypt (0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)
