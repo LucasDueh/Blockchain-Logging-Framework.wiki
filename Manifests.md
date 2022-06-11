@@ -16,12 +16,13 @@ SET CONNECTION "wss://eth-mainnet.alchemyapi.io/v2/43UD7sDV0NX1hgJIZZms5btltccfF
 ```
 
 ### Contract ABI
-The ABI of a contract can be copied from the respective etherscan page by navigating to `Contract > Contract ABI > Copy ABI to Clipboard`.
+The ABI of a contract can be copied from the respective Etherscan page by navigating to `Contract > Contract ABI > Copy ABI to Clipboard`.
 
 ### Determining a Suitable Block Range
-In order to extract meaningful data, it is necessary to find out a block range that holds lots of transactions related to the DApp under scrutiny. A suitable time frame can be inferred by visiting the DApp-related etherscan page and then navigating to the time series graph under `Analytics > Transactions`. To get the block by date, a suitable npm package is [ethereum-block-by-date](https://www.npmjs.com/package/ethereum-block-by-date).
+In order to extract meaningful data, it is necessary to find out a block range that holds lots of transactions related to the DApp under scrutiny. A suitable time frame can be inferred by visiting the DApp-related Etherscan page and then navigating to the time series graph under `Analytics > Transactions`. To get the block by date, a suitable npm package is [ethereum-block-by-date](https://www.npmjs.com/package/ethereum-block-by-date).
 
 ## DApps
+Here is a list of the examined DApps. For each DApp, the name and address, the link to the related Etherscan page, the path to the manifest document and a link to the documentation/whitepaper/Github is supplied.
 
 ### SportCrypt
 * Contract(s): [SportCrypt (0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)
