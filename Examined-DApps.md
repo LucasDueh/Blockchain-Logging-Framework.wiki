@@ -68,18 +68,18 @@ For each examined DApp, the contract names and addresses, the links to related E
     * [UniswapV2Pair: WBTC (0xBb2b8038a1640196FbE3e38816F3e67Cba72D940)](https://etherscan.io/address/0xBb2b8038a1640196FbE3e38816F3e67Cba72D940)
 * Process Activities (based on Solidity events and functions):
   * _Pair Created_
-    * Solidity Event: `PairCreated(address indexed token0,address indexed token1,address pair, uint256 noname)`
+    * Solidity Event: `PairCreated(address indexed token0,address indexed token1,address pair, uint256 noname)` of contract [UniswapV2Factory]
   * _Tokens Burned_
-    * Solidity Event: `Burn(address indexed sender,uint256 amount0,uint256 amount1,address indexed to)`
+    * Solidity Event: `Burn(address indexed sender,uint256 amount0,uint256 amount1,address indexed to)` of respective Pair contract
   * _Tokens Minted_
-    * Solidity Event: `Mint(address indexed sender,uint256 amount0,uint256 amount1)`
+    * Solidity Event: `Mint(address indexed sender,uint256 amount0,uint256 amount1)` of respective Pair contract
   * _Tokens Swapped_
-    * Solidity Event: `Swap(address indexed sender,uint256 amount0In,uint256 amount1In,uint256 amount0Out,uint256 amount1Out,address indexed to)`
+    * Solidity Event: `Swap(address indexed sender,uint256 amount0In,uint256 amount1In,uint256 amount0Out,uint256 amount1Out,address indexed to)` of respective Pair contract
   * _Tokens Synced_
-    * Solidity Event: `Sync(uint112 reserve0,uint112 reserve1)`
+    * Solidity Event: `Sync(uint112 reserve0,uint112 reserve1)` of respective Pair contract
   * _Tokens Skimmed_
-    * Solidity Function: `skim(address to)`
-  * Furthermore: Activities corresponding to public/external functions of UniswapV2Router
+    * Solidity Function: `skim(address to)` of respective Pair contract
+  * Furthermore: Activities corresponding to public/external functions of [UniswapV2Router](https://etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D)
 * Path to manifests (there is one manifest per Pair contract):
   * ```src/main/resources/thesis/alchemix/uniswap_XYZ.bcql```
 * Documentation: [https://docs.uniswap.org/protocol/V2/introduction](https://docs.uniswap.org/protocol/V2/introduction)
