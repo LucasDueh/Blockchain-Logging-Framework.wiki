@@ -63,17 +63,23 @@ For each examined DApp, the contract names and addresses, the links to related E
 * Path (there is one manifest per Pair contract):
   * ```src/main/resources/thesis/alchemix/uniswap_XYZ.bcql```
 * Process Activities (based on Solidity events and functions):
-  * _Pair Created_ (`PairCreated(address indexed token0,address indexed token1,address pair, uint256 noname)`
-  * _Tokens Burned_
-  * _Tokens Minted_
-  * _Tokens Swapped_
-  * _Tokens Skimmed_
+  * _Pair Created_ (`PairCreated(address indexed token0,address indexed token1,address pair, uint256 noname)`)
+  * _Tokens Burned_ (`Burn(address indexed sender,uint256 amount0,uint256 amount1,address indexed to)`)
+  * _Tokens Minted_ (`Mint(address indexed sender,uint256 amount0,uint256 amount1)`)
+  * _Tokens Swapped_ (`Swap(address indexed sender,uint256 amount0In,uint256 amount1In,uint256 amount0Out,uint256 amount1Out,address indexed to)`)
+  * _Tokens Synced_ (`Sync(uint112 reserve0,uint112 reserve1)`)
+  * _Tokens Skimmed_ (`skim(address to)`)
   * Furthermore: Activities corresponding to public/external functions of UniswapV2Router
 * Documentation: [https://docs.uniswap.org/protocol/V2/introduction](https://docs.uniswap.org/protocol/V2/introduction)
 
 ### Axie Infinity
 * Contract(s): [Axie Infinity: AXIE Token (0xF5b0A3eFB8e8E4c201e2A935F110eAaF3FFEcb8d)](https://etherscan.io/address/0xF5b0A3eFB8e8E4c201e2A935F110eAaF3FFEcb8d)
 * Path: ```src/main/resources/thesis/alchemix/axie_infinity.bcql```
+* Process Activities (based on Solidity events):
+  * _Axie Spawned_ (`AxieSpawned(uint256 indexed _axieId,address indexed _owner,uint256 _genes)`)
+  * _Axie Retired_ (`AxieRetired(uint256 indexed _axieId)`)
+  * _Axie Evolved_ (`AxieEvolved(uint256 indexed _axieId,uint256 _oldGenes,uint256 _newGenes)`)
+  * _Axie Rebirthed_ (`AxieRebirthed(uint256 indexed _axieId,uint256 _genes)`)
 * Whitepaper: [https://whitepaper.axieinfinity.com](https://whitepaper.axieinfinity.com)
 
 ### Crypto Kitties
