@@ -55,9 +55,14 @@ For each examined DApp, the contract names and addresses, the links to related E
 * Documentation: [https://docs.uniswap.org/protocol/V2/introduction](https://docs.uniswap.org/protocol/V2/introduction)
 
 ### Axie Infinity
+* Contract(s): [Axie Infinity: AXIE Token (0xF5b0A3eFB8e8E4c201e2A935F110eAaF3FFEcb8d)](https://etherscan.io/address/0xF5b0A3eFB8e8E4c201e2A935F110eAaF3FFEcb8d)
 * Path: ```src/main/resources/thesis/alchemix/axie_infinity.bcql```
 * Whitepaper: [https://whitepaper.axieinfinity.com](https://whitepaper.axieinfinity.com)
 
 ### Crypto Kitties
+* Contract(s):
+  * [CryptoKitties: Core (0x06012c8cf97BEaD5deAe237070F9587f8E7A266d)](https://etherscan.io/address/0x06012c8cf97bead5deae237070f9587f8e7a266d)
+  * [CryptoKitties: Sales Auction (0xb1690C08E213a35Ed9bAb7B318DE14420FB57d8C)](https://etherscan.io/address/0xb1690C08E213a35Ed9bAb7B318DE14420FB57d8C#code)
+  [CryptoKitties: Siring Auction (0xC7af99Fe5513eB6710e6D5f44F9989dA40F27F26)](https://etherscan.io/address/0xc7af99fe5513eb6710e6d5f44f9989da40f27f26)
 * Path: ```src/main/resources/thesis/alchemix/crypto_kitties.bcql```
 * Whitepaper: [https://drive.google.com/file/d/1soo-eAaJHzhw_XhFGMJp3VNcQoM43byS/view](https://drive.google.com/file/d/1soo-eAaJHzhw_XhFGMJp3VNcQoM43byS/view)
