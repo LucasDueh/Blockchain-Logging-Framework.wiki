@@ -88,4 +88,9 @@ For each examined DApp, the contract names and addresses, the links to related E
   * [CryptoKitties: Sales Auction (0xb1690C08E213a35Ed9bAb7B318DE14420FB57d8C)](https://etherscan.io/address/0xb1690C08E213a35Ed9bAb7B318DE14420FB57d8C#code)
   * [CryptoKitties: Siring Auction (0xC7af99Fe5513eB6710e6D5f44F9989dA40F27F26)](https://etherscan.io/address/0xc7af99fe5513eb6710e6d5f44f9989da40f27f26)
 * Path: ```src/main/resources/thesis/alchemix/crypto_kitties.bcql```
+* Process Activities based on Solidity events and functions. In the thesis, only the functions and events related to the `Transfer` event were highlighted:
+  * `transfer(address _to,uint256 _tokenId)`
+  * `transferFrom(address _from,address _to,uint256 _tokenId)`
+  * `Transfer(address from, address to, uint256 tokenId)`
+  * `bid(uint256 _tokenId)`
 * Whitepaper: [https://drive.google.com/file/d/1soo-eAaJHzhw_XhFGMJp3VNcQoM43byS/view](https://drive.google.com/file/d/1soo-eAaJHzhw_XhFGMJp3VNcQoM43byS/view)
