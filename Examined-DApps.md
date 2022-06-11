@@ -30,11 +30,11 @@ For each examined DApp, the contract names and addresses, the links to related E
 * Path: ```src/main/resources/thesis/alchemix/sportcrypt.bcql```
 * Process Activities (solely based on Solidity events):
   * _Match Created_
-  * _Positions Set_
-  * _Positions Set Error_
-  * _Position Cancelled_
-  * _Reward Claimed_
-  * _Match Finalized_
+  * _Positions Set_ (`LogTrade(address indexed takerAccount,address indexed makerAccount,uint256 indexed matchId,uint256 orderHash,uint8 orderDirection,uint8 price,uint256 longAmount,int256 newLongPosition,uint256 shortAmount,int256 newShortPosition)`)
+  * _Positions Set Error_ (`LogTradeError(address indexed takerAccount,address indexed makerAccount,uint256 indexed matchId,uint256 orderHash,uint16 status)`)
+  * _Position Cancelled_ (`LogOrderCancel(address indexed account,uint256 indexed matchId,uint256 orderHash)`)
+  * _Reward Claimed_ (`LogClaim(address indexed account,uint256 indexed matchId,uint256 amount)`)
+  * _Match Finalized_ (`LogFinalizeMatch(uint256 indexed matchId,uint8 finalPrice)`)
 * GitHub: [https://github.com/sportcrypt/sportcrypt-contract](https://github.com/sportcrypt/sportcrypt-contract)
 
 ### Alchemix
