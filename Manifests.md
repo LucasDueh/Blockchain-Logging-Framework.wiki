@@ -6,21 +6,32 @@ The following endpoints are instantiated by the cloud-based services [Alchemy](h
 * ```wss://eth-mainnet.alchemyapi.io/v2/43UD7sDV0NX1hgJIZZms5btltccfFqqN```
 * ```wss://mainnet.infura.io/ws/v3/ecc103e7c4f4426ab15fb39e38176d67```
 
+## Standard Settings for each DApp
+```
+SET BLOCKCHAIN "Ethereum";
+SET OUTPUT FOLDER "./output";
+SET ABORT ON EXCEPTION false;
+SET EMISSION MODE "default batching";
+SET CONNECTION "wss://eth-mainnet.alchemyapi.io/v2/43UD7sDV0NX1hgJIZZms5btltccfFqqN";
+```
+
 ## Determining a Suitable Block Range
 In order to extract meaningful data, it is necessary to find out a block range that holds lots of transactions related to the DApp under scrutiny. A suitable time frame can be inferred by visiting the DApp-related etherscan page and then navigating to the time series graph under `Analytics > Transactions`. To get the block by date, a suitable npm package is [ethereum-block-by-date](https://www.npmjs.com/package/ethereum-block-by-date).
 
 # DApps
 
 ## SportCrypt
-* Contracts: [SportCrypt(0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)SportCrypt
+* Contract(s): [SportCrypt (0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)
 * Path: ```src/main/resources/thesis/alchemix/sportcrypt.bcql```
 * GitHub: ```https://github.com/sportcrypt/sportcrypt-contract```
 
 ## Alchemix
+* Contract(s): [Alchemist (0x5C6374a2ac4EBC38DeA0Fc1F8716e5Ea1AdD94dd)](https://etherscan.io/address/0x5C6374a2ac4EBC38DeA0Fc1F8716e5Ea1AdD94dd)
 * Path: ```src/main/resources/thesis/alchemix/alchemix.bcql```
 * Documentation: ```https://alchemix-finance.gitbook.io/user-docs/```
 
 ## Uniswap V2
+* Contract(s): 
 * Path: ```src/main/resources/thesis/alchemix/uniswap_TOKEN.bcql```
 * Documentation: ```https://docs.uniswap.org/protocol/V2/introduction```
 
