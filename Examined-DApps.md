@@ -1,10 +1,5 @@
-## General
-
-### Connecting to an Ethereum Node
-A connection to an Ethereum node is required. This can be done by setting up an own node or by making use of cloud-based services.
-The following endpoints have been instantiated by the cloud-based services [Alchemy](https://www.alchemy.com) and [Infura](https://infura.io):
-* ```wss://eth-mainnet.alchemyapi.io/v2/43UD7sDV0NX1hgJIZZms5btltccfFqqN```
-* ```wss://mainnet.infura.io/ws/v3/ecc103e7c4f4426ab15fb39e38176d67```
+## DApps
+For each examined DApp, the contract names and addresses, the links to related Etherscan pages, the path to the manifest document and a link to the documentation/whitepaper/Github are supplied.
 
 ### Manifest Standard Settings
 ```
@@ -14,43 +9,6 @@ SET ABORT ON EXCEPTION false;
 SET EMISSION MODE "default batching";
 SET CONNECTION "wss://eth-mainnet.alchemyapi.io/v2/43UD7sDV0NX1hgJIZZms5btltccfFqqN";
 ```
-
-### Contract ABI
-The ABI of a contract can be copied from the respective Etherscan page by navigating to `Contract > Contract ABI > Copy ABI to Clipboard`.
-
-### Determining a Suitable Block Range
-In order to extract meaningful data, it is necessary to find out a block range that holds lots of transactions related to the DApp under scrutiny. A suitable time frame can be inferred by visiting the DApp-related Etherscan page and then navigating to the time series graph under `Analytics > Transactions`. To get the block by date, a suitable npm package is [ethereum-block-by-date](https://www.npmjs.com/package/ethereum-block-by-date).
-
-Example Script (written in JavaScript):
-
-```
-const EthDater = require('ethereum-block-by-date');
-const provider = new ethers.providers.CloudflareProvider();
-
-const dater = new EthDater(
-  provider // Ethers provider, required.
-);
-
-const getBlockNumbers = async () => {
-  let startBlock = await dater.getDate(
-    '2019-03-14T00:00:00Z', // Date, required. Any valid moment.js value: string, milliseconds, Date() object, moment() object.
-    true, // Block after, optional. Search for the nearest block before or after the given date. By default true.
-    false // Refresh boundaries, optional. Recheck the latest block before request. By default false.
-  );
-
-  let endBlock = await dater.getDate(
-    '2019-03-17T00:00:00Z',
-    true,
-    false
-  );
-
-  console.log(startBlock);
-  console.log(endBlock);
-};
-```
-
-## DApps
-For each examined DApp, the contract names and addresses, the links to related Etherscan pages, the path to the manifest document and a link to the documentation/whitepaper/Github are supplied.
 
 ### SportCrypt
 * Solidity Events
