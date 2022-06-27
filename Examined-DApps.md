@@ -37,11 +37,11 @@ The next iteration of SportCrypt by the same developers is called [Degens](https
 ### Alchemix
 Alchemix is a DeFi platform that allows registered users take out loans, in the form of fungible tokens, that repay themselves over time.
 First, the user has to deposit a collateral into a vault.
-Then, the user selects the type of token for the loan and is able to borrow tokens equivalent to 50\% of the value deposited, or less.
+Then, the user selects the type of token for the loan and is able to borrow tokens equivalent to 50% of the value deposited, or less.
 The application puts the collaterals of all users into liquidity pools and uses the interest of the deposited collaterals to repay the borrowed loan.
 The generated value is referred to as the _yield_ and is specified on a yearly basis.
 Harvested yield is aggregated and pays off the global debt of the system, reducing the debt of all depositors.
-Whenever the debt is decreased, the user is able to _withdraw_ additional tokens until the $50\%$ mark is reached again.
+Whenever the debt is decreased, the user is able to _withdraw_ additional tokens until the 50% mark is reached again.
 Once the yield has fully repaid the loan, or, alternatively, the user has paid back the borrowed loan, the user is able to get back his collateral.
 
 Here, in order to generate a process model, we focus on exploiting external/public functions the user is able to call via transactions.
