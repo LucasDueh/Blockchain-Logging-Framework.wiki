@@ -129,6 +129,7 @@ Each process instance corresponds to the lifecycle of a kitty and is uniquely id
   * [CryptoKitties: Core (0x06012c8cf97BEaD5deAe237070F9587f8E7A266d)](https://etherscan.io/address/0x06012c8cf97bead5deae237070f9587f8e7a266d)
   * [CryptoKitties: Sales Auction (0xb1690C08E213a35Ed9bAb7B318DE14420FB57d8C)](https://etherscan.io/address/0xb1690C08E213a35Ed9bAb7B318DE14420FB57d8C#code)
   * [CryptoKitties: Siring Auction (0xC7af99Fe5513eB6710e6D5f44F9989dA40F27F26)](https://etherscan.io/address/0xc7af99fe5513eb6710e6d5f44f9989da40f27f26)
+* Process Instance: Identified by the id of the kitty
 * Process Activities based on Solidity events and functions. In the thesis, only the functions and events related to the `Transfer` event were highlighted:
   * `transfer(address _to,uint256 _tokenId)`
   * `transferFrom(address _from,address _to,uint256 _tokenId)`
