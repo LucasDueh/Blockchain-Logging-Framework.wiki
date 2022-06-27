@@ -11,7 +11,10 @@ SET CONNECTION "wss://eth-mainnet.alchemyapi.io/v2/43UD7sDV0NX1hgJIZZms5btltccfF
 ```
 
 ### SportCrypt
-* Solidity Events
+SportCrypt is a betting platform that allows users to bet on sports events.
+It was the first Ethereum-based sportsbetting exchange launched in 2017.
+The next iteration of SportCrypt by the same developers is called [Degens](https://degens.com).
+
 * Contract(s): [SportCrypt (0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)
 * Process Activities (solely based on Solidity events):
   * _Match Created_
