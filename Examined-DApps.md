@@ -32,7 +32,7 @@ The next iteration of SportCrypt by the same developers is called [Degens](https
     * Solidity Event: `LogFinalizeMatch(uint256 indexed matchId,uint8 finalPrice)`
 * Path to Manifest: ```src/main/resources/thesis/alchemix/sportcrypt.bcql```
 * [GitHub](https://github.com/sportcrypt/sportcrypt-contract)
-* [Whitepaper](https://sportcrypt.com/whitepaper.pdf) unfortunately, it seems to be offline)
+* [Whitepaper](https://sportcrypt.com/whitepaper.pdf) (unfortunately, it seems to be offline)
 
 ### Alchemix
 Alchemix is a DeFi platform that allows registered users take out loans, in the form of fungible tokens, that repay themselves over time.
