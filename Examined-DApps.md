@@ -14,6 +14,7 @@ SET CONNECTION "wss://eth-mainnet.alchemyapi.io/v2/43UD7sDV0NX1hgJIZZms5btltccfF
 SportCrypt is a betting platform that allows users to bet on sports events.
 It was the first Ethereum-based sportsbetting exchange launched in 2017.
 The next iteration of SportCrypt by the same developers is called [Degens](https://degens.com).
+Each process instance corresponds to a sport match that users place their biddings on and is identified by its generated match id.
 
 * Contract(s): [SportCrypt (0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)
 * Process Instance: Each process instance corresponds to a sports match users can bet on and is identified by its match id.
@@ -50,7 +51,7 @@ Each process instance corresponds to a transaction initiator and is identified b
 
 * Contract(s): [Alchemist (0x5C6374a2ac4EBC38DeA0Fc1F8716e5Ea1AdD94dd)](https://etherscan.io/address/0x5C6374a2ac4EBC38DeA0Fc1F8716e5Ea1AdD94dd)
 * Process Instance: Identified by sender address (`tx.from`)
-* Process Activities:
+* Process Activities (equal to the function names of the ABI entries):
   * _depositUnderlying_: Deposit tokens into the specified vault
   * _withdrawUnderlying_: Withdraw tokens from the specified vault
   * _repay_: Use external funds to pay off part of the loan
@@ -124,6 +125,8 @@ Additionally, a kitty can be paired with other cats to breed new kitty.
 Kitties can be auctioned.
 Then, other users can place a bid in these auctions to become the new owner of the kitty.
 Each process instance corresponds to the lifecycle of a kitty and is uniquely identified by the id of the kitty.
+
+A more in-depth case study on CryptoKitties conducted by Klinkmüller et al. can be found [here](https://ingo-weber.github.io/dapp-data/cryptokitties.html).
 
 * Contract(s):
   * [CryptoKitties: Core (0x06012c8cf97BEaD5deAe237070F9587f8E7A266d)](https://etherscan.io/address/0x06012c8cf97bead5deae237070f9587f8e7a266d)
