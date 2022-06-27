@@ -68,7 +68,7 @@ Each process instance is identified by the address of the deployed Pair contract
 * Contract(s):
   * [UniswapV2Factory (0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f)](https://etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f)
   * [Router02 (0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D)](https://etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D)
-  * Instances of UniswapV2Pair:
+  * Instances of UniswapV2Pair (a sample of 12 deployed Pair contracts that are most interacted with by users):
     * [UniswapV2Pair: AMPL (0xc5be99A02C6857f9Eac67BbCE58DF5572498F40c)](https://etherscan.io/address/0xc5be99a02c6857f9eac67bbce58df5572498f40c#code)
     * [UniswapV2Pair: CORE (0x32ce7e48debdccbfe0cd037cc89526e4382cb81b)](https://etherscan.io/address/0x32ce7e48debdccbfe0cd037cc89526e4382cb81b)
     * [UniswapV2Pair: DAI (0xa478c2975ab1ea89e8196811f51a7b7ade33eb11)](https://etherscan.io/address/0xa478c2975ab1ea89e8196811f51a7b7ade33eb11)
