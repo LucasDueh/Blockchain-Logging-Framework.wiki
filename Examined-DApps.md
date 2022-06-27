@@ -19,17 +19,17 @@ Each process instance corresponds to a sport match that users place their biddin
 * Contract(s): [SportCrypt (0x37304b0AB297f13F5520c523102797121182fb5B)](https://etherscan.io/address/0x37304b0ab297f13f5520c523102797121182fb5b#code)
 * Process Instance: Each process instance corresponds to a sports match users can bet on and is identified by its match id.
 * Process Activities (solely based on Solidity events):
-  * _Match Created_ 
+  * _Match Created_: The betting market for the match has opened
     * The contract does not have an explicit log entry that signals the creation of a match. This event is written to the log whenever one of the other log entries is read and the value of `matchId` was read the first time, thus, identifying a new process instance.
-  * _Positions Set_
+  * _Positions Set_: A user sets his positions on the match
     * Solidity Event: `LogTrade(address indexed takerAccount,address indexed makerAccount,uint256 indexed matchId,uint256 orderHash,uint8 orderDirection,uint8 price,uint256 longAmount,int256 newLongPosition,uint256 shortAmount,int256 newShortPosition)`
-  * _Positions Set Error_
+  * _Positions Set Error_: An error occurred after a user attempted to set his position
     * Solidity Event: `LogTradeError(address indexed takerAccount,address indexed makerAccount,uint256 indexed matchId,uint256 orderHash,uint16 status)`
-  * _Position Cancelled_
+  * _Position Cancelled_: A user cancels his position
     * Solidity Event: `LogOrderCancel(address indexed account,uint256 indexed matchId,uint256 orderHash)`
-  * _Reward Claimed_
+  * _Reward Claimed_: A user claims his reward
     * Solidity Event: `LogClaim(address indexed account,uint256 indexed matchId,uint256 amount)`
-  * _Match Finalized_
+  * _Match Finalized_: The betting market for the match has closed
     * Solidity Event: `LogFinalizeMatch(uint256 indexed matchId,uint8 finalPrice)`
 * Path to Manifest: ```src/main/resources/thesis/alchemix/sportcrypt.bcql```
 * [GitHub](https://github.com/sportcrypt/sportcrypt-contract)
@@ -61,7 +61,7 @@ Each process instance corresponds to a transaction initiator and is identified b
 * [Documentation](https://alchemix-finance.gitbook.io/user-docs/)
 
 ### Uniswap V2
-Uniswap V2 is a decentralized exchange (DEX), that allows swapping two ERC-20 tokens. The contract UniswapV2Pair is deployed for each registered pair of ERC-20 tokens. Each pair manages a liquidity pool that contains the reserves of the two respective tokens. Accounts that provide liquidity to the pools are called liquidity providers. Every time they provide liquidity (i.e., they create new tokens of the specified pair via a mint function), they receive a fixed amount of liquidity tokens, relative to the amount provided. Each time a trader interacts with the contract to swap his tokens, Uniswap applies a 0.30% fee to the trades. The fees are added to a pair-specific reserve that is later distributed to all liquidity providers. In order to get their deposits back and access the fees accrued, liquidity providers have to burn a portion of their liquidity tokens, i.e., pay a fixed amount that is relative to the reclaimed liquidity. The contract UniswapV2Factory is a singleton factory contract that is responsible for the creation of pairs. Each time the reserves of a pool are updated, the two tokens that form the pair are synced. The function skim has to be called by liquidity providers to withdraw tokens, when the amount of deposited tokens gets too high and reaches a certain threshold.
+Uniswap V2 is a decentralized exchange (DEX), that allows swapping two ERC-20 tokens. The contract UniswapV2Pair is deployed for each registered pair of ERC-20 tokens. Each pair manages a liquidity pool that contains the reserves of the two respective tokens. Accounts that provide liquidity to the pools are called liquidity providers. Every time they provide liquidity (i.e., they create new tokens of the specified pair via a _mint_ function), they receive a fixed amount of liquidity tokens, relative to the amount provided. Each time a trader interacts with the contract to _swap_ his tokens, Uniswap applies a 0.30% fee to the trades. The fees are added to a pair-specific reserve that is later distributed to all liquidity providers. In order to get their deposits back and access the fees accrued, liquidity providers have to _burn_ a portion of their liquidity tokens, i.e., pay a fixed amount that is relative to the reclaimed liquidity. The contract UniswapV2Factory is a singleton factory contract that is responsible for the creation of pairs. Each time the reserves of a pool are updated, the two tokens that form the pair are _synced_. The function _skim_ has to be called by liquidity providers to withdraw tokens, when the amount of deposited tokens gets too high and reaches a certain threshold.
 
 Each process instance is identified by the address of the deployed Pair contract. The identified process activities are Pair Created, Liquidity Tokens Burned, Liquidity Tokens Minted, Tokens Swapped, Tokens Synced and Tokens Skimmed. For this DApp, there is one manifest per smart contract. The reason for this is that, for each examined Pair contract, the block range takes different values. Thus, the resulting event log was manually put together by merging the individual event logs associated with the examined Pair contracts.
 
@@ -83,22 +83,23 @@ Each process instance is identified by the address of the deployed Pair contract
     * [UniswapV2Pair: WBTC (0xBb2b8038a1640196FbE3e38816F3e67Cba72D940)](https://etherscan.io/address/0xBb2b8038a1640196FbE3e38816F3e67Cba72D940)
 * Process Instance: Identified by the address of the deployed Pair contract
 * Process Activities (based on Solidity events and functions):
-  * _Pair Created_
+  * _Pair Created_: The Pair contract was deployed on Ethereum
     * Solidity Event: `PairCreated(address indexed token0,address indexed token1,address pair, uint256 noname)` of contract [UniswapV2Factory](https://etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f)
-  * _Tokens Burned_
+  * _Tokens Burned_: Liquidity tokens are burned
     * Solidity Event: `Burn(address indexed sender,uint256 amount0,uint256 amount1,address indexed to)` of respective Pair contract
-  * _Tokens Minted_
+  * _Tokens Minted_: New tokens of the specified pair minted
     * Solidity Event: `Mint(address indexed sender,uint256 amount0,uint256 amount1)` of respective Pair contract
-  * _Tokens Swapped_
+  * _Tokens Swapped_: A user swapped tokens
     * Solidity Event: `Swap(address indexed sender,uint256 amount0In,uint256 amount1In,uint256 amount0Out,uint256 amount1Out,address indexed to)` of respective Pair contract
-  * _Tokens Synced_
+  * _Tokens Synced_: The specified pair of tokens are synced
     * Solidity Event: `Sync(uint112 reserve0,uint112 reserve1)` of respective Pair contract
-  * _Tokens Skimmed_
+  * _Tokens Skimmed_: A liquidity provider called the function `skim` to withdraw tokens that reached over threshold
     * Solidity Function: `skim(address to)` of respective Pair contract
   * Furthermore: Activities corresponding to public/external functions of [UniswapV2Router](https://etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D)
 * Path to manifests (there is one manifest per Pair contract):
   * ```src/main/resources/thesis/alchemix/uniswap_XYZ.bcql```
 * [Documentation](https://docs.uniswap.org/protocol/V2/introduction)
+* Note: Looking at the source code provides the valuable insight that `skim` is a low-level function that is called only from contracts which perform important safety checks. Thus, each execution of this function is triggered by an internal transaction. As of now, the BLF is not able to capture internal transactions, and, consequently, the event `Tokens Skimmed` cannot be detected.
 
 ### Axie Infinity
 AxieInfinity is a NFT-based online video game in which users can collect digital assets called _axies_ that can be collected, battled and traded.
@@ -107,13 +108,13 @@ Each process instance corresponds to the lifecycle of an axie and is uniquely id
 * Contract(s): [Axie Infinity: AXIE Token (0xF5b0A3eFB8e8E4c201e2A935F110eAaF3FFEcb8d)](https://etherscan.io/address/0xF5b0A3eFB8e8E4c201e2A935F110eAaF3FFEcb8d)
 * Process Instance: Identified by the id of the axie
 * Process Activities (based on Solidity events):
-  * _Axie Spawned_
+  * _Axie Spawned_: A new axie was created
     * Solidity Event: `AxieSpawned(uint256 indexed _axieId,address indexed _owner,uint256 _genes)`
-  * _Axie Retired_
+  * _Axie Retired_: An axie was retired
     * Solidity Event: `AxieRetired(uint256 indexed _axieId)`
-  * _Axie Evolved_
+  * _Axie Evolved_: An axie was evolved
     * Solidity Event: `AxieEvolved(uint256 indexed _axieId,uint256 _oldGenes,uint256 _newGenes)`
-  * _Axie Rebirthed_
+  * _Axie Rebirthed_: An axie was rebirthed
     * Solidity Event: `AxieRebirthed(uint256 indexed _axieId,uint256 _genes)`
 * Path to manifest: ```src/main/resources/thesis/alchemix/axie_infinity.bcql```
 * [Whitepaper](https://whitepaper.axieinfinity.com)
@@ -134,9 +135,9 @@ A more in-depth case study on CryptoKitties conducted by Klinkmüller et al. can
   * [CryptoKitties: Siring Auction (0xC7af99Fe5513eB6710e6D5f44F9989dA40F27F26)](https://etherscan.io/address/0xc7af99fe5513eb6710e6d5f44f9989da40f27f26)
 * Process Instance: Identified by the id of the kitty
 * Process Activities based on Solidity events and functions. In the thesis, only the functions and events related to the `Transfer` event were highlighted:
-  * `transfer(address _to,uint256 _tokenId)`
-  * `transferFrom(address _from,address _to,uint256 _tokenId)`
-  * `Transfer(address from, address to, uint256 tokenId)`
-  * `bid(uint256 _tokenId)`
+  * `transfer(address _to,uint256 _tokenId)`: Transfer the token to another user
+  * `transferFrom(address _from,address _to,uint256 _tokenId)`: Transfer the token to another user. Requires approval
+  * `Transfer(address from, address to, uint256 tokenId)`: The ownership of a kitty changed
+  * `bid(uint256 _tokenId)`: Make a bidding on an auction
 * Path to manifest: ```src/main/resources/thesis/alchemix/crypto_kitties.bcql```
 * [Whitepaper](https://drive.google.com/file/d/1soo-eAaJHzhw_XhFGMJp3VNcQoM43byS/view)
